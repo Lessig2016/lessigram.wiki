@@ -22,18 +22,6 @@
 7. User can directly set their profile avatar or cover photo directly
 
 
-## CreativeSDK Tools We Need
-
-- Stickers
-    - Logo
-    - Lockups
-    - Glasses?
-- Overlays/Frames for additional #FeelTheNerd lockups
-- [Crop (presets)](https://creativesdk.adobe.com/docs/web/#/articles/gettingstarted/index.html#constructor-config-croppresets) for the different photo types? (or specifically drive user to different instance which is pre-set with dimensions?)
-
-Any others would be ok to use, but not necessary/required
-
-
 ## User Flow
 
 - User arrives at lessig2016.us and clicks button for Lessigram
@@ -46,3 +34,21 @@ Any others would be ok to use, but not necessary/required
 - User can then add stickers (with transform controls) or overlays (auto-sized to fit)
 - User can save photo and we store it to a temp file and display it on the 
 - User can chose to publish it to previously-authorized social service and authenticate others for cross-posting (question around how the different aspect ratios will affect this)
+
+
+## Tech Possibilities
+
+- [CreativeSDK](creativesdk.com) for editing photos (formerly Aviary, bought by Adobe)
+- [Dropzone.js](http://dropzonejs.com) for uploading
+
+
+## CreativeSDK Tools We Need (if we use that tool)
+
+- Stickers
+    - Logo
+    - Lockups
+    - Glasses?
+- Overlays/Frames for additional #FeelTheNerd lockups
+- [Crop (presets)](https://creativesdk.adobe.com/docs/web/#/articles/gettingstarted/index.html#constructor-config-croppresets) for the different photo types? (or specifically drive user to different instance which is pre-set with dimensions?)
+
+Any others would be ok to use, but not necessary/required
