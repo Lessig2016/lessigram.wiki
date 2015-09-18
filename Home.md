@@ -7,7 +7,7 @@
 3. User can choose a variety of dimensions, including:
     - Profile avatar (square)
     - Facebook cover (851:315)
-    - Twitter cover (2500:500)
+    - Twitter cover (1500:500)
     - LinkedIn cover (1400:425)
 4. User can position "stickers" on photo:
     - Move
